@@ -2,7 +2,7 @@
 ```bash
 #Open http://192.168.100.110/sql1/
 #Enter the following payload in the Password field and submit:
-# " or 1=1-- x
+" or 1=1-- x
 #Submit the returned flag on the platform
 ```
 
