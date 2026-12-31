@@ -33,9 +33,9 @@
 #Open http://192.168.100.10/sql4/
 #Enter the following values and submit:
 #Username:
-# x" union select 'admin',md5('pjatk')-- x
+x" union select 'admin',md5('pjatk')-- x
 #Password:
-# pjatk
+pjatk
 #Submit the returned flag on the platform
 ```
 
