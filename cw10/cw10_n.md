@@ -7,3 +7,12 @@
 ```
 
 > **Answer:** `PJATK{oryes_a0e49ae}`
+
+## 10.2
+```bash
+#Open http://192.168.100.10/sql2/
+#Use the example provided in the exercise instructions
+#Submit the returned flag on the platform
+```
+
+> **Answer:** `PJATK{simpleSQLi_182bb10}`
