@@ -16,3 +16,12 @@
 ```
 
 > **Answer:** `PJATK{simpleSQLi_182bb10}`
+
+## 10.3
+```bash
+#Open http://192.168.100.10/sql3/
+#Use the UNION SELECT example provided in the exercise instructions
+#Submit the returned flag on the platform
+```
+
+> **Answer:** `PJATK{unionDATA_70fc57e}`
