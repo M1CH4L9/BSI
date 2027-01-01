@@ -6,7 +6,9 @@
 <u>XSS</u>
 #Open http://192.168.100.111/ in the browser
 #Select the Stored XSS tab
-#Enter ${\color{red}test}$ in the message field and click Send!
+<pre>
+# Enter <b>test</b> in the message field and click Send!
+</pre>
 #XSS is displayed as underlined text in the User-Agent field
 #Task completes automatically
 #Reset general.useragent.override in about:config
