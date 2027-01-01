@@ -11,3 +11,11 @@
 #Task completes automatically
 #Reset general.useragent.override in about:config
 ```
+
+## 11.2
+```bash
+#Repeat the Firefox configuration method from 11.1 in the homework lab
+#Use a JavaScript alert displaying XSS instead of underlined HTML
+#The browser displays the XSS alert, confirming JavaScript execution
+#Reset general.useragent.override in about:config after the exercise
+```
