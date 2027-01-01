@@ -24,8 +24,10 @@
 ```bash
 #Open http://192.168.100.11/ in the browser
 #Select the Stored XSS tab
-#Enter the payload provided in the exercise in the message field
-#Click Send! (an alert displaying the test cookie appears)
+#Enter the following payload in the message field:
+# <script>alert(document.cookie)</script>
+#Click Send! (an alert displaying the cookie appears)
 #Click OK
 #If the task does not complete automatically, open http://192.168.100.11/status and submit the flag on the platform
 ```
+
