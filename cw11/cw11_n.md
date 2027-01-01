@@ -3,7 +3,7 @@
 #Open http://192.168.100.11/ in the browser
 #Select the Stored XSS tab
 #Enter the following payload in the message field:
-# <u>XSS</u>
+<u>XSS</u>
 #Click Send! (the message is displayed as underlined text)
 #Task completes automatically
 #If not, open http://192.168.100.11/status and submit the flag on the platform
@@ -14,7 +14,7 @@
 #Open http://192.168.100.11/ in the browser
 #Select the Stored XSS tab
 #Enter the following payload in the message field:
-# <script>alert('XSS')</script>
+<script>alert('XSS')</script>
 #Click Send! (an alert displaying XSS appears)
 #Click OK
 #If the task does not complete automatically, open http://192.168.100.11/status and submit the flag on the platform
@@ -25,7 +25,7 @@
 #Open http://192.168.100.11/ in the browser
 #Select the Stored XSS tab
 #Enter the following payload in the message field:
-# <script>alert(document.cookie)</script>
+<script>alert(document.cookie)</script>
 #Click Send! (an alert displaying the cookie appears)
 #Click OK
 #If the task does not complete automatically, open http://192.168.100.11/status and submit the flag on the platform
