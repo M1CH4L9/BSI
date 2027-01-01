@@ -8,3 +8,14 @@
 #Task completes automatically
 #If not, open http://192.168.100.11/status and submit the flag on the platform
 ```
+
+## 11.2
+```bash
+#Open http://192.168.100.11/ in the browser
+#Select the Stored XSS tab
+#Enter the following payload in the message field:
+# <script>alert('XSS')</script>
+#Click Send! (an alert displaying XSS appears)
+#Click OK
+#If the task does not complete automatically, open http://192.168.100.11/status and submit the flag on the platform
+```
