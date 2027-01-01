@@ -3,7 +3,7 @@
 #Open a new tab in Firefox and enter about:config
 #Search for general.useragent.override and create it as a String
 #Set its value to:
-# <u>XSS</u>
+<u>XSS</u>
 #Open http://192.168.100.111/ in the browser
 #Select the Stored XSS tab
 #Enter test in the message field and click Send!
